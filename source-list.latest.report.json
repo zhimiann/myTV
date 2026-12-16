@@ -1,8 +1,8 @@
 {
-  "name": "LibreTV 精选源 2026-12-14 (30个)",
+  "name": "LibreTV 精选源 2026-12-16 (30个)",
   "_meta": {
-    "generatedAt": "2026-12-14T20:55:38.683Z",
-    "probeElapsedSec": 4.6,
+    "generatedAt": "2026-12-16T00:24:07.425Z",
+    "probeElapsedSec": 6.1,
     "probeConfig": {
       "concurrency": 10,
       "timeoutMs": 6000
@@ -54,154 +54,154 @@
   },
   "sources": [
     {
-      "name": "🎬无尽资源",
-      "url": "https://api.wujinapi.me/api.php/provide/vod",
-      "detail": "探活 314ms"
-    },
-    {
-      "name": "🎬最大资源",
-      "url": "https://api.zuidapi.com/api.php/provide/vod",
-      "detail": "探活 393ms"
-    },
-    {
-      "name": "🎬新浪资源",
-      "url": "https://api.xinlangapi.com/xinlangapi.php/provide/vod/api.php/provide/vod",
-      "detail": "探活 407ms"
+      "name": "🎬U酷影视",
+      "url": "https://api.ukuapi88.com/api.php/provide/vod",
+      "detail": "探活 394ms"
     },
     {
       "name": "🎬红牛资源",
       "url": "https://www.hongniuzy2.com/api.php/provide/vod",
-      "detail": "探活 409ms"
-    },
-    {
-      "name": "🎬魔都动漫",
-      "url": "https://caiji.moduapi.cc/api.php/provide/vod",
-      "detail": "探活 422ms"
-    },
-    {
-      "name": "🎬U酷影视",
-      "url": "https://api.ukuapi88.com/api.php/provide/vod",
-      "detail": "探活 425ms"
-    },
-    {
-      "name": "光速资源",
-      "url": "http://api.guangsuapi.com/api.php/provide/vod/from/gsm3u8",
-      "detail": "探活 553ms"
+      "detail": "探活 395ms"
     },
     {
       "name": "🎬豪华资源",
       "url": "https://hhzyapi.com/api.php/provide/vod",
-      "detail": "探活 560ms"
+      "detail": "探活 415ms"
     },
     {
-      "name": "🎬速播资源",
-      "url": "https://subocaiji.com/api.php/provide/vod",
-      "detail": "探活 616ms"
+      "name": "🎬魔都动漫",
+      "url": "https://caiji.moduapi.cc/api.php/provide/vod",
+      "detail": "探活 476ms"
     },
     {
-      "name": "🎬暴风资源",
-      "url": "https://bfzy2.tv/api.php/provide/vod",
-      "detail": "探活 696ms"
+      "name": "光速资源",
+      "url": "http://api.guangsuapi.com/api.php/provide/vod/from/gsm3u8",
+      "detail": "探活 590ms"
     },
     {
       "name": "U酷",
       "url": "https://api.ukuapi.com/api.php/provide/vod",
-      "detail": "探活 779ms"
-    },
-    {
-      "name": "🎬电影天堂",
-      "url": "http://caiji.dyttzyapi.com/api.php/provide/vod",
-      "detail": "探活 920ms"
-    },
-    {
-      "name": "最大",
-      "url": "http://zuidazy.me/api.php/provide/vod",
-      "detail": "探活 922ms"
-    },
-    {
-      "name": "优质资源",
-      "url": "https://api.yyzy-tv.vip/inc/apijson.php/api.php/provide/vod",
-      "detail": "探活 980ms"
-    },
-    {
-      "name": "虎牙",
-      "url": "https://www.huyaapi.com/api.php/provide/vod",
-      "detail": "探活 992ms"
-    },
-    {
-      "name": "🎬非凡资源",
-      "url": "https://api.ffzyapi.com/api.php/provide/vod",
-      "detail": "探活 1020ms"
-    },
-    {
-      "name": "紅牛資源",
-      "url": "http://hongniuzy2.com/api.php/provide/vod/from/hnm3u8",
-      "detail": "探活 1033ms"
-    },
-    {
-      "name": "🎬极速资源",
-      "url": "https://jszyapi.com/api.php/provide/vod",
-      "detail": "探活 1215ms"
-    },
-    {
-      "name": "量子資源",
-      "url": "http://cj.lziapi.com/api.php/provide/vod/from/lzm3u8",
-      "detail": "探活 1231ms"
-    },
-    {
-      "name": "🎬魔都资源",
-      "url": "https://www.mdzyapi.com/api.php/provide/vod",
-      "detail": "探活 1237ms"
-    },
-    {
-      "name": "🎬-爱奇艺-",
-      "url": "https://iqiyizyapi.com/api.php/provide/vod",
-      "detail": "探活 1297ms"
+      "detail": "探活 653ms"
     },
     {
       "name": "非凡资源（备用）",
       "url": "https://ffzy5.tv/api.php/provide/vod",
-      "detail": "探活 1358ms"
+      "detail": "探活 730ms"
     },
     {
-      "name": "🎬iKun资源",
-      "url": "https://ikunzyapi.com/api.php/provide/vod",
-      "detail": "探活 1420ms"
+      "name": "优质资源",
+      "url": "https://api.yyzy-tv.vip/inc/apijson.php/api.php/provide/vod",
+      "detail": "探活 907ms"
+    },
+    {
+      "name": "虎牙",
+      "url": "https://www.huyaapi.com/api.php/provide/vod",
+      "detail": "探活 930ms"
+    },
+    {
+      "name": "最大",
+      "url": "http://zuidazy.me/api.php/provide/vod",
+      "detail": "探活 930ms"
+    },
+    {
+      "name": "🎬速播资源",
+      "url": "https://subocaiji.com/api.php/provide/vod",
+      "detail": "探活 989ms"
+    },
+    {
+      "name": "紅牛資源",
+      "url": "http://hongniuzy2.com/api.php/provide/vod/from/hnm3u8",
+      "detail": "探活 1164ms"
+    },
+    {
+      "name": "量子資源",
+      "url": "http://cj.lziapi.com/api.php/provide/vod/from/lzm3u8",
+      "detail": "探活 1241ms"
+    },
+    {
+      "name": "🎬新浪资源",
+      "url": "https://api.xinlangapi.com/xinlangapi.php/provide/vod/api.php/provide/vod",
+      "detail": "探活 1257ms"
+    },
+    {
+      "name": "🎬-爱奇艺-",
+      "url": "https://iqiyizyapi.com/api.php/provide/vod",
+      "detail": "探活 1283ms"
     },
     {
       "name": "🎬如意资源",
       "url": "https://cj.rycjapi.com/api.php/provide/vod",
-      "detail": "探活 1490ms"
+      "detail": "探活 1382ms"
+    },
+    {
+      "name": "🎬电影天堂",
+      "url": "http://caiji.dyttzyapi.com/api.php/provide/vod",
+      "detail": "探活 1419ms"
+    },
+    {
+      "name": "🎬无尽资源",
+      "url": "https://api.wujinapi.me/api.php/provide/vod",
+      "detail": "探活 1528ms"
     },
     {
       "name": "🎬茅台资源",
       "url": "https://caiji.maotaizy.cc/api.php/provide/vod",
-      "detail": "探活 1534ms"
+      "detail": "探活 1696ms"
     },
     {
-      "name": "🎬360 资源",
-      "url": "https://360zyzz.com/api.php/provide/vod",
-      "detail": "探活 1648ms"
+      "name": "🎬非凡资源",
+      "url": "https://api.ffzyapi.com/api.php/provide/vod",
+      "detail": "探活 1720ms"
     },
     {
       "name": "麒麟资源",
       "url": "https://www.qlys.cc/api.php/provide/vod",
-      "detail": "探活 1780ms"
+      "detail": "探活 1764ms"
+    },
+    {
+      "name": "🎬最大资源",
+      "url": "https://api.zuidapi.com/api.php/provide/vod",
+      "detail": "探活 1820ms"
+    },
+    {
+      "name": "🎬iKun资源",
+      "url": "https://ikunzyapi.com/api.php/provide/vod",
+      "detail": "探活 1880ms"
+    },
+    {
+      "name": "🎬暴风资源",
+      "url": "https://bfzy2.tv/api.php/provide/vod",
+      "detail": "探活 1992ms"
     },
     {
       "name": "360",
       "url": "https://360zy.com/api.php/provide/vod",
-      "detail": "探活 1786ms"
-    },
-    {
-      "name": "🎬量子资源",
-      "url": "https://cj.lzcaiji.com/api.php/provide/vod",
-      "detail": "探活 1986ms"
+      "detail": "探活 2013ms"
     },
     {
       "name": "🎬猫眼资源",
       "url": "https://api.maoyanapi.top/api.php/provide/vod",
-      "detail": "探活 2010ms"
+      "detail": "探活 2271ms"
+    },
+    {
+      "name": "🎬极速资源",
+      "url": "https://jszyapi.com/api.php/provide/vod",
+      "detail": "探活 2390ms"
+    },
+    {
+      "name": "🎬魔都资源",
+      "url": "https://www.mdzyapi.com/api.php/provide/vod",
+      "detail": "探活 2742ms"
+    },
+    {
+      "name": "🎬量子资源",
+      "url": "https://cj.lzcaiji.com/api.php/provide/vod",
+      "detail": "探活 2760ms"
+    },
+    {
+      "name": "🎬360 资源",
+      "url": "https://360zyzz.com/api.php/provide/vod",
+      "detail": "探活 2767ms"
     }
   ],
   "liveSources": []
